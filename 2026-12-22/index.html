@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
@@ -6,66 +6,53 @@
   <title>Композиция и постановка танца — 22.12.2026</title>
   <meta name="description" content="Афиша авторских танцевальных постановок студентов групп 296 и 388. Руководитель — Абдрахимова Энже Альбертовна.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="neva-home.css">
-  <script src="neva-carousel.js" defer></script>
+  <link rel="stylesheet" href="modern-base.css">
+  <link rel="stylesheet" href="modern-home.css">
+  <script src="modern-carousel.js" defer></script>
 </head>
 <body id="top">
   <header class="masthead">
-    <div class="frame">
+    <div class="frame bar">
       <a class="brand" href="#top">Постановки танца</a>
-      <span class="railing" aria-hidden="true"></span>
-      <a class="nav-link" href="#shows">Афиша ↓</a>
+      <a class="nav" href="#shows">Афиша <span aria-hidden="true">↓</span></a>
     </div>
   </header>
-
   <main>
-    <section class="hero" aria-labelledby="heading">
-      <div class="hero-photo">
-        <img src="assets/vecher-na-neve.jpg" alt="" fetchpriority="high">
-      </div>
-      <div class="frame hero-copy">
-        <p class="date">Санкт-Петербург · <time datetime="2026-12-22">22.12.2026</time></p>
-        <h1 id="heading">Композиция и<br>постановка танца</h1>
-        <p class="hero-details">
-          <span>Группы 296 и 388</span>
-          <span>Абдрахимова Энже Альбертовна</span>
-        </p>
-        <a class="action" href="#shows">Смотреть постановки <span aria-hidden="true">↓</span></a>
+    <section class="intro" aria-labelledby="heading">
+      <div class="frame intro-grid">
+        <div class="intro-copy">
+          <p class="event-meta">Санкт-Петербург <span aria-hidden="true">/</span> <time datetime="2026-12-22">22.12.2026</time></p>
+          <h1 id="heading">Композиция<br>и постановка<br>танца</h1>
+          <p class="intro-info"><span>Группы 296 и 388</span><span>Абдрахимова Энже Альбертовна</span></p>
+          <a class="button" href="#shows">Смотреть постановки <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="intro-photo"><img src="assets/tantsuyushchiy-sankt-peterburg.jpg" alt="Танцовщица на зимней набережной Невы на фоне Петропавловской крепости" fetchpriority="high"></figure>
       </div>
     </section>
-
-    <section class="frame program" id="shows" aria-labelledby="program-title">
-      <div class="program-head">
-        <div class="program-label">
-          <h2 id="program-title">Постановки</h2>
-          <p class="count">20 постановок</p>
+    <section class="frame program" id="shows" aria-labelledby="shows-title">
+      <div class="program-heading">
+        <h2 id="shows-title">Постановки</h2>
+        <p>20 постановок</p>
+      </div>
+      <div class="showcase">
+        <div class="coverflow" role="region" aria-roledescription="карусель" aria-label="Постановки" hidden>
+          <div class="cf-stage" tabindex="0" aria-label="Карусель постановок"><div class="cf-track"></div></div>
+          <div class="cf-controls">
+            <button type="button" class="cf-arrow cf-arrow--prev" aria-label="Предыдущая постановка">←</button>
+            <div class="cf-dots" role="group" aria-label="Выбор постановки"></div>
+            <button type="button" class="cf-arrow cf-arrow--next" aria-label="Следующая постановка">→</button>
+          </div>
+        </div>
+        <div class="cf-caption" aria-live="polite" hidden>
+          <p class="cf-caption__num"></p>
+          <h3 class="cf-caption__title"></h3>
+          <p class="cf-caption__desc"></p>
+          <a class="button cf-caption__cta" href="#">Открыть постановку →</a>
         </div>
       </div>
-
-      <div class="coverflow" role="region" aria-roledescription="карусель" aria-label="Постановки" hidden>
-        <button class="cf-arrow cf-arrow--prev" type="button" aria-label="Предыдущая постановка">‹</button>
-        <div class="cf-stage" tabindex="0" aria-label="Карусель постановок">
-          <div class="cf-track"></div>
-        </div>
-        <button class="cf-arrow cf-arrow--next" type="button" aria-label="Следующая постановка">›</button>
-      </div>
-      <div class="cf-caption" aria-live="polite" hidden>
-        <div class="cf-caption__num"></div>
-        <h3 class="cf-caption__title"></h3>
-        <p class="cf-caption__desc"></p>
-        <a class="cf-caption__cta" href="#">Открыть постановку →</a>
-      </div>
-      <div class="cf-dots" role="group" aria-label="Выбор постановки"></div>
-      <noscript><p><a href="catalog.html">Открыть афишу в виде списка</a></p></noscript>
+      <noscript><p><a class="direction-link" href="catalog.html">Открыть афишу в виде списка</a></p></noscript>
     </section>
   </main>
-
-  <footer>
-    <div class="frame">
-      <span>Композиция и постановка танца</span>
-      <a href="#top">Наверх ↑</a>
-    </div>
-  </footer>
-
+  <footer><div class="frame foot"><span>Композиция и постановка танца</span><a href="#top">Наверх ↑</a></div></footer>
 </body>
 </html>

@@ -1,0 +1,32 @@
+    .work { padding-block: 34px 46px; }
+    .back { display: inline-block; font-size: .9rem; font-weight: 630; color: #365367; margin-bottom: 25px; }
+    .back:hover { text-decoration: underline; text-underline-offset: .2em; }
+    .layout { display: grid; grid-template-columns: minmax(0, .98fr) minmax(0, 1fr); align-items: center; gap: clamp(30px, 6vw, 100px); }
+    .photo { margin: 0; background: var(--night); }
+    .photo img { width: 100%; max-height: 730px; object-fit: contain; }
+    .text { min-width: 0; container-type: inline-size; }
+    h1 { margin: 0 0 24px; font-size: clamp(2rem, 5vw, 6rem); font-size: clamp(2rem, min(6.6vw, 14cqi), 6rem); line-height: .96; letter-spacing: -.052em; font-weight: 690; overflow-wrap: anywhere; }
+    h2 { margin: 0 0 8px; font-size: 1.06rem; line-height: 1.35; font-weight: 680; }
+    .description { max-width: 480px; margin: 0; color: #344453; line-height: 1.7; font-size: clamp(1rem, 1.45vw, 1.14rem); }
+    .credits { margin-top: 23px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .credits ul { margin: 0; padding: 0; list-style: none; color: #344453; }
+    .credits li + li { margin-top: 4px; }
+    .description + .description { margin-top: .75em; }
+    .category { margin: -8px 0 15px; color: #365367; font-size: .86rem; font-weight: 650; }
+    .photos { border-top: 1px solid var(--line); margin-top: 30px; padding-top: 20px; }
+    .photos-grid { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
+    .photos-grid img { width: min(100%, 480px); max-height: 650px; object-fit: contain; background: var(--night); }
+    .related { display: flex; justify-content: space-between; gap: 20px; padding-top: 19px; margin-top: 29px; border-top: 1px solid var(--line); font-size: .89rem; color: #365367; }
+    .related a { min-width: 0; overflow-wrap: anywhere; }
+    .related a:last-child { text-align: right; }
+    .related a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    @media (max-width: 690px) {
+      .work { padding-top: 21px; }
+      .back { margin-bottom: 15px; }
+      .layout { grid-template-columns: 1fr; gap: 18px; }
+      .text { display: contents; }
+      .category { grid-row: 2; margin: -7px 0 0; }
+      h1 { grid-row: 1; margin: 0; font-size: clamp(2rem, 11vw, 4.4rem); }
+      .photo { max-width: 430px; width: 100%; justify-self: center; }
+      .credits { margin-top: 0; }
+    }
