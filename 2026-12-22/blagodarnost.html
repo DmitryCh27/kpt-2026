@@ -10,11 +10,11 @@
     <meta name="description" content="Благодарность руководителю Абдрахимовой Энже Альбертовне за помощь и поддержку.">
     <style>
       :root {
-        --bg: #0b0407;
+        --bg: #101f2c;
         --text: #f4f1ed;
         --muted: #bdb7b1;
         --line: rgba(255, 255, 255, 0.14);
-        --accent: #d01d24;
+        --accent: #d6b57a;
         --max: 1160px;
       }
 
@@ -40,7 +40,7 @@
         left: 0;
         right: 0;
         border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        background: rgba(11, 4, 7, 0.6);
+        background: rgba(16, 31, 44, 0.6);
         backdrop-filter: blur(18px);
       }
 
@@ -103,8 +103,8 @@
         inset: 0;
         z-index: -1;
         background:
-          radial-gradient(circle at 50% 42%, rgba(11, 4, 7, 0.45) 0%, rgba(11, 4, 7, 0.82) 58%, rgba(11, 4, 7, 0.96) 100%),
-          radial-gradient(120% 70% at 50% -10%, rgba(208, 29, 36, 0.3), transparent 55%);
+          radial-gradient(circle at 50% 42%, rgba(16, 31, 44, 0.45) 0%, rgba(16, 31, 44, 0.82) 58%, rgba(16, 31, 44, 0.96) 100%),
+          radial-gradient(120% 70% at 50% -10%, rgba(214, 181, 122, 0.3), transparent 55%);
       }
 
       .card {
@@ -125,7 +125,8 @@
         margin: 0 0 22px;
         font-size: clamp(2.6rem, 8vw, 5.2rem);
         line-height: 0.98;
-        font-weight: 900;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
       }
 
       .card p {
@@ -193,12 +194,13 @@
     <script>
       const covers = [
         "assets/penie-dyun-1.jpg",
-        "assets/raspuskayus-1.jpg",
         "assets/distorted-1.jpg",
+        "assets/raspuskayus-1.jpg",
         "assets/affection-1.jpg",
         "assets/vodit-za-nos-1.jpg",
         "assets/fatum-necesse-est-1.jpg",
         "assets/pavlinya-strast-1.jpg",
+        "assets/na-utro-1.jpg",
         "assets/hip-hop-school-1.jpg",
         "assets/uyutnaya-nepodvizhnost-1.jpg",
         "assets/za-predelami-roli-1.jpg",
@@ -210,8 +212,7 @@
         "assets/parazit-1.jpg",
         "assets/kartonnye-strasti-1.jpg",
         "assets/koshki-myshki-1.jpg",
-        "assets/ruki-v-vozduh-1.jpg",
-        "assets/na-utro-1.jpg"
+        "assets/ruki-v-vozduh-1.jpg"
       ];
       const collage = document.getElementById("collage");
       // Заполняем сетку с запасом, чтобы коллаж покрыл весь экран

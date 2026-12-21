@@ -1,70 +1,41 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Всё имеет своё место. Всё укрыто, сохранено и защищено от времени. Здесь тихо, спокойно и привычно. Но иногда даже самое неподвижное стремится к жизни. Однажды появляется желание сбросить покров, выйти за пределы привычной формы и почувствовать свободу. Но всегда ли мы готовы к тому, о чём так долго мечтали?">
-    <title>Уютная неподвижность — постановка</title>
-    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="performance.css">
-  </head>
-  <body>
-    <div class="page">
-      <header class="nav" aria-label="Основная навигация">
-        <div class="nav__inner">
-          <a class="brand" href="index.html#shows" aria-label="На главную, ко всем постановкам">
-            <span class="brand__mark" aria-hidden="true"></span>
-            <span>← Все постановки</span>
-          </a>
-          <nav class="nav__links" aria-label="Разделы страницы">
-            <a href="#libretto">Описание</a>
-            <a href="#staff">Постановщик</a>
-          </nav>
-        </div>
-      </header>
-
-      <main>
-        <div class="hero" style="--cover: url('assets/uyutnaya-nepodvizhnost-1.jpg')">
-          <img class="hero__photo" src="assets/uyutnaya-nepodvizhnost-1.jpg" alt="Фотография постановки «Уютная неподвижность»" fetchpriority="high">
-        </div>
-
-        <section class="hero-intro" aria-labelledby="show-title">
-          <div class="wrap">
-            <p class="eyebrow">композиция и постановка танца</p>
-            <h1 id="show-title">Уютная неподвижность</h1>
-
-          </div>
-        </section>
-
-        <section id="libretto" class="libretto" aria-labelledby="libretto-title">
-          <div class="wrap">
-            <div class="section-head"><h2 id="libretto-title">Описание</h2></div>
-            <p class="libretto__text">Всё имеет своё место. Всё укрыто, сохранено и защищено от времени. Здесь тихо, спокойно и привычно. Но иногда даже самое неподвижное стремится к жизни. Однажды появляется желание сбросить покров, выйти за пределы привычной формы и почувствовать свободу. Но всегда ли мы готовы к тому, о чём так долго мечтали?</p>
-          </div>
-        </section>
-
-        <section id="staff" class="staff" aria-labelledby="staff-title">
-          <div class="wrap">
-            <div class="section-head"><h2 id="staff-title">Постановщик</h2></div>
-            <div class="staff-grid">
-              <article class="staff-card">
-                <span class="staff-card__num" aria-hidden="true">01</span>
-                <h3 class="staff-card__name">Прищепа Ксения</h3>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <nav class="wrap show-nav" aria-label="Другие постановки">
-          <a href="hip-hop-school.html">← Hip-hop school</a>
-          <a href="za-predelami-roli.html">За пределами роли →</a>
-        </nav>
-      </main>
-
-      <footer class="footer">
-        <span>© 2026 «Уютная неподвижность»</span>
-        <span>Композиция и постановка танца</span>
-      </footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Уютная неподвижность — постановка</title>
+  <meta name="description" content="Всё имеет своё место. Всё укрыто, сохранено и защищено от времени. Здесь тихо, спокойно и привычно. Но иногда даже самое неподвижное стремится к жизни. Однажды появляется желание сбросить покров, выйти за пределы привычной формы и почувствовать свободу. Но всегда ли мы готовы к тому, о чём так долго мечтали?">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="neva-performance.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame">
+      <a class="brand" href="index.html">Постановки танца</a>
+      <a href="index.html#shows">Афиша</a>
     </div>
-  </body>
+  </header>
+  <main class="frame page">
+    <a class="crumb" href="index.html#shows">← Все постановки</a>
+    <div class="production">
+      <figure><img src="assets/uyutnaya-nepodvizhnost-1.jpg" alt="Фотография постановки «Уютная неподвижность»" fetchpriority="high"></figure>
+      <div class="content">
+        <h1>Уютная неподвижность</h1>
+        <section aria-labelledby="description">
+          <h2 id="description">Описание</h2>
+          <p class="description">Всё имеет своё место. Всё укрыто, сохранено и защищено от времени. Здесь тихо, спокойно и привычно. Но иногда даже самое неподвижное стремится к жизни. Однажды появляется желание сбросить покров, выйти за пределы привычной формы и почувствовать свободу. Но всегда ли мы готовы к тому, о чём так долго мечтали?</p>
+        </section>
+        <section class="credits" aria-labelledby="credits">
+          <h2 id="credits">Постановщик</h2>
+          <ul><li>Прищепа Ксения</li></ul>
+        </section>
+      </div>
+    </div>
+
+    <nav class="related" aria-label="Другие постановки">
+      <a href="hip-hop-school.html">← Hip-hop school</a>
+      <a href="za-predelami-roli.html">За пределами роли →</a>
+    </nav>
+  </main>
+</body>
 </html>
