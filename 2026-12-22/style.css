@@ -11,6 +11,8 @@
   background: var(--bg);
   color: var(--paper);
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 * { box-sizing: border-box; }
@@ -123,8 +125,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .section-head {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 12px;
+  gap: 6px 12px;
   margin-bottom: 20px;
 }
 .section-head h2 { font-size: clamp(2.75rem, 5vw, 4.7rem); letter-spacing: -.056em; line-height: 1; margin: 0; }
@@ -138,7 +141,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .filter, .empty button {
-  min-height: 42px;
+  min-height: 44px;
   border: 1px solid var(--line);
   padding: 8px 15px;
   background: transparent;
@@ -155,7 +158,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   align-items: center;
   padding: 0 12px;
   gap: 8px;
-  min-height: 42px;
+  min-height: 44px;
   width: min(100%, 290px);
   border: 1px solid var(--line);
   color: var(--muted);
@@ -197,7 +200,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .card a:hover .card-arrow, .card a:focus-visible .card-arrow { background: var(--accent); color: #201410; }
 .card a:hover img { transform: scale(1.035); }
 .card-label { padding: 12px 0 15px; }
-.card h3 { margin: 0; font-size: clamp(1.15rem, 2.2vw, 2rem); letter-spacing: -.035em; }
+.card h3 { margin: 0; overflow-wrap: anywhere; font-size: clamp(1.15rem, 2.2vw, 2rem); letter-spacing: -.035em; }
 .child-label { display: block; margin: 7px 0 0; color: var(--accent); font-size: .8125rem; }
 .empty { padding: 26px 0; color: var(--muted); }
 
