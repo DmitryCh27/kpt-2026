@@ -1,50 +1,82 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Три эпохи, три разных стиля и своя история в каждом движении. Хип-хоп меняется вместе со временем, но сохраняет свою главную особенность — свободу быть собой.">
-  <title>Hip-hop school — танцевальная постановка</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Три эпохи, три разных стиля и своя история в каждом движении. Хип-хоп меняется вместе со временем, но сохраняет свою главную особенность — свободу быть собой.">
+    <title>Hip-hop school — постановка</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="performance.css">
+  </head>
+  <body>
+    <div class="page">
+      <header class="nav" aria-label="Основная навигация">
+        <div class="nav__inner">
+          <a class="brand" href="index.html#shows" aria-label="На главную, ко всем постановкам">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <span>← Все постановки</span>
+          </a>
+          <nav class="nav__links" aria-label="Разделы страницы">
+            <a href="#libretto">Либретто</a>
+            <a href="#staff">Постановщики</a>
+          </nav>
+        </div>
+      </header>
 
-</head>
-<body>
+      <main>
+        <div class="hero" style="--cover: url('assets/hip-hop-school-1.jpg')">
+          <img class="hero__photo" src="assets/hip-hop-school-1.jpg" alt="Фотография постановки «Hip-hop school»" fetchpriority="high">
+        </div>
 
+        <section class="hero-intro" aria-labelledby="show-title">
+          <div class="wrap">
+            <p class="eyebrow">композиция и постановка танца</p>
+            <h1 id="show-title">Hip-hop school</h1>
 
-<header class="header" id="top">
-  <div class="frame bar">
-    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14m0-14L5 19"/></svg> <span>Композиция и постановка танца</span></a>
-    <a class="menu-link" href="index.html#shows">Все постановки <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
-  </div>
-</header>
-<main class="frame detail">
-  <a class="back-link" href="index.html#shows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg> Все постановки</a>
-  <h1>Hip-hop school</h1>
+          </div>
+        </section>
 
-  <div class="detail-grid">
-    <div class="gallery"><img src="assets/hip-hop-school-1.jpg" alt="Фотография постановки «Hip-hop school»" >
+        <section id="libretto" class="libretto" aria-labelledby="libretto-title">
+          <div class="wrap">
+            <div class="section-head"><h2 id="libretto-title">Либретто</h2></div>
+            <p class="libretto__text">Три эпохи, три разных стиля и своя история в каждом движении. Хип-хоп меняется вместе со временем, но сохраняет свою главную особенность — свободу быть собой.</p>
+          </div>
+        </section>
+
+        <section id="staff" class="staff" aria-labelledby="staff-title">
+          <div class="wrap">
+            <div class="section-head"><h2 id="staff-title">Постановщики</h2></div>
+            <div class="staff-grid">
+              <article class="staff-card">
+                <span class="staff-card__num" aria-hidden="true">01</span>
+                <h3 class="staff-card__name">Соболева Юлия</h3>
+              </article>
+              <article class="staff-card">
+                <span class="staff-card__num" aria-hidden="true">02</span>
+                <h3 class="staff-card__name">Иващева Алина</h3>
+              </article>
+              <article class="staff-card">
+                <span class="staff-card__num" aria-hidden="true">03</span>
+                <h3 class="staff-card__name">Каменькова Кристина</h3>
+              </article>
+              <article class="staff-card">
+                <span class="staff-card__num" aria-hidden="true">04</span>
+                <h3 class="staff-card__name">Фарзалиев Роман</h3>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <nav class="wrap show-nav" aria-label="Другие постановки">
+          <a href="pavlinya-strast.html">← Павлинья страсть</a>
+          <a href="uyutnaya-nepodvizhnost.html">Уютная неподвижность →</a>
+        </nav>
+      </main>
+
+      <footer class="footer">
+        <span>© 2026 «Hip-hop school»</span>
+        <span>Композиция и постановка танца</span>
+      </footer>
     </div>
-    <div class="detail-copy">
-      <section>
-        <h2>О постановке</h2>
-        <p>Три эпохи, три разных стиля и своя история в каждом движении. Хип-хоп меняется вместе со временем, но сохраняет свою главную особенность — свободу быть собой.</p>
-      </section>
-      <section>
-        <h2>Постановщики</h2>
-        <ul><li>Соболева Юлия</li><li>Иващева Алина</li><li>Каменькова Кристина</li><li>Фарзалиев Роман</li></ul>
-      </section>
-    </div>
-  </div>
-  <nav class="show-nav" aria-label="Другие постановки">
-    <a href="pavlinya-strast.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg><span>Павлинья страсть</span></a>
-    <a href="uyutnaya-nepodvizhnost.html"><span>Уютная неподвижность</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
-  </nav>
-</main>
-
-<footer class="frame footer">
-  <span>Композиция и постановка танца</span>
-  <a class="menu-link" href="#top">Наверх <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V5m-6 6 6-6 6 6"/></svg></a>
-</footer>
-</body>
+  </body>
 </html>
