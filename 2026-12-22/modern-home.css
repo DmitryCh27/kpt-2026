@@ -36,10 +36,14 @@
       width: min(44%, 670px);
       margin: 0;
       transform: translateY(-50%);
-      opacity: .48;
+      color: #efddc1;
+      opacity: .7;
+      font: 400 clamp(2.75rem, 8.2vw, 8rem)/1 Georgia, "Times New Roman", serif;
+      font-variant-numeric: lining-nums;
+      text-align: center;
+      white-space: nowrap;
       pointer-events: none;
     }
-    .intro-mark img { width: 100%; height: auto; }
     .program { padding: clamp(36px, 5vw, 69px) 0 45px; scroll-margin-top: 11px; }
     .program-heading {
       display: flex;
@@ -100,7 +104,7 @@
     .cf-caption { align-self: center; padding-block: 10px 24px; }
     .cf-caption__num { display: block; margin: 0 0 13px; font-size: .83rem; font-weight: 650; color: #32566f; letter-spacing: .035em; }
     .cf-caption__title { margin: 0 0 13px; font-size: clamp(2rem, 3.55vw, 3.5rem); font-weight: 700; line-height: 1.02; letter-spacing: -.047em; overflow-wrap: anywhere; }
-    .cf-caption__desc { margin: 0 0 20px; color: #344453; line-height: 1.61; font-size: .96rem; }
+    .cf-caption__desc { margin: 16px 0 0; color: #344453; line-height: 1.61; font-size: .96rem; }
     .cf-caption .button { background: #182b3d; color: #fff; }
     .cf-caption .button:hover { background: #264259; }
     .direction-link { color: #244c66; }
@@ -116,7 +120,8 @@
         width: min(94%, 420px);
         justify-self: center;
         transform: none;
-        margin-top: 21px;
+        margin-top: 24px;
+        font-size: clamp(2.55rem, 12vw, 5rem);
       }
       .intro-copy { padding: 31px 0 0; }
       .event-meta { font-size: .72rem; margin-bottom: 15px; }
@@ -126,7 +131,7 @@
       .cf-stage { min-height: 218px; height: clamp(218px, 68vw, 330px); }
       .cf-slide { width: 64%; border-width: 3px; }
       .cf-caption { padding: 0; }
-      .cf-caption__desc { font-size: .93rem; margin-bottom: 15px; }
+      .cf-caption__desc { font-size: .93rem; }
       .cf-dot { width: 20px; }
     }
     @media (orientation: landscape) and (max-height: 430px) {
