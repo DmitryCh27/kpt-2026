@@ -26,9 +26,9 @@
     .production { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1fr); align-items: center; gap: clamp(35px, 7vw, 110px); }
     figure { margin: 0; padding: 14px; background: var(--navy); }
     figure img { display: block; width: 100%; height: auto; max-height: min(76vh, 760px); object-fit: contain; }
-    .content { min-width: 0; }
+    .content { min-width: 0; container-type: inline-size; }
     h1, h2 { font-family: var(--serif); font-weight: 400; }
-    h1 { overflow-wrap: anywhere; margin: 0 0 24px; font-size: clamp(3.35rem, 7vw, 6.35rem); line-height: .96; letter-spacing: -.062em; }
+    h1 { overflow-wrap: anywhere; margin: 0 0 24px; font-size: clamp(2rem, 5vw, 6.35rem); font-size: clamp(2rem, min(7vw, 15cqi), 6.35rem); line-height: .96; letter-spacing: -.062em; }
     h1::after { content: ""; display: block; width: 58px; height: 2px; margin-top: 25px; background: var(--brass); }
     h2 { margin: 0 0 9px; font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.08; letter-spacing: -.03em; }
     .description { max-width: 490px; margin: 0; color: #343c3e; font-size: clamp(1.02rem, 1.58vw, 1.19rem); line-height: 1.65; }
@@ -53,7 +53,7 @@
       figure { padding: 9px; max-width: 440px; width: 100%; justify-self: center; }
       .content { display: contents; }
       .category { grid-row: 2; margin: -9px 0 0; }
-      h1 { grid-row: 1; margin: 0; font-size: clamp(2.85rem, 10.1vw, 4.4rem); }
+      h1 { grid-row: 1; margin: 0; font-size: clamp(2rem, 11vw, 4.4rem); }
       h1::after { width: 44px; margin-top: 13px; }
       .credits { margin-top: 0; padding-top: 15px; }
       .related { margin-top: 27px; }

@@ -250,4 +250,13 @@
       .cf-caption__desc { font-size: .92rem; }
     }
 
+    @media (orientation: landscape) and (max-height: 430px) {
+      .program { padding-top: 21px; }
+      .program-head { padding-bottom: 10px; margin-bottom: 12px; }
+      .program-label::before { margin-bottom: 8px; }
+      .coverflow { --slide-width: clamp(136px, 44vh, 185px); }
+      .cf-stage { height: calc(var(--slide-width) * 1.25 + 18px); }
+      .cf-slide__media img { padding-block: 26px 35px; }
+    }
+
     @media (prefers-reduced-motion: reduce) { .cf-slide { transition: none; } }
